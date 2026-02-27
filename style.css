@@ -1,0 +1,57 @@
+body {
+    background: #ffffff
+}
+
+.principal{
+background: #ffffff; 
+padding: 30px; 
+}
+
+.itens{
+ font-style: italic;
+}
+
+h2{
+text-align: center;
+}
+.beneficios{
+    background: #ffffff;
+    padding: 20px;
+
+}
+ul{ 
+    display: inline-block; /* Alinhar pela linha de cima*/
+    vertical-align: top; /* alinhar oelo topo*/
+    width: 20%; /*definir largura*/
+    margin-right: 15%;
+}
+
+img {
+    width: 30%;
+}
+
+/* Para fazer anotacaoes*/
+
+#banner {
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+    margin-right: 15%;
+    margin-left: 25%;
+}
+
+h1 {
+    text-align: center
+}
+
+p {
+    text-align: center;
+}
+
+#missao {
+    font-size: 40px
+}
+
+em strong {
+    color: #ffffff;
+}
